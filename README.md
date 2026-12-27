@@ -67,7 +67,7 @@
  </p>
 <p align="center">
 <a href="https://github.com/san9min/tunix-hack.git">
-    <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=san9min&repo=tunix-hack&title_color=ffffff&icon_color=ffffff&text_color=ffffff&bg_color=30,06B6D4,1E40AF" alt="san9min/tunix-hack" />
+    <img src="./cards/tunix-hack.svg" alt="san9min/tunix-hack" />
 </a>
 </p>
 
@@ -78,7 +78,7 @@
  
 <p align="center">
 <a href="https://github.com/YAIxPOZAlabs/MuseDiffusion.git">
-    <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=YAIxPOZAlabs&repo=MuseDiffusion&title_color=fff&icon_color=f9f9f9&text_color=f9f9f9&bg_color=30,634FE1,416CB3&" alt="YAIxPOZAlabs/MuseDiffusion" />
+    <img src="./cards/MuseDiffusion.svg" alt="YAIxPOZAlabs/MuseDiffusion" />
 </a>
 </p>
 
@@ -86,14 +86,15 @@
 
 <p align="center">
 <a href="https://github.com/studio-YAIVERSE/studio-YAIVERSE">
-    <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=studio-YAIVERSE&repo=studio-YAIVERSE&title_color=fff&icon_color=f9f9f9&text_color=f9f9f9&bg_color=30,BB2694,BB2649&" alt="studio-YAIVERSE" />
+    <img src="./cards/studio-YAIVERSE.svg" alt="studio-YAIVERSE" />
 </a>
 </p>
 
 <h4 align="center"> Cartoon Avatar Generation 🥸 </h4>
 <p align="center">
 <a href="https://github.com/minsu1206/YAIVERSE">
-    <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=minsu1206&repo=YAIVERSE&title_color=fff&icon_color=f9f9f9&text_color=f9f9f9&bg_color=30,8866AB,6667AB&" alt="YAIVERSE" />
+    <img src="./cards/YAIVERSE.svg" alt="YAIVERSE" />
+</a>
 </p>
 
     
@@ -101,7 +102,7 @@
 
 <p align="center">
 <a href="https://github.com/san9min/TimeSeriesAnomalyDetection.git">
-    <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=san9min&repo=TimeSeriesAnomalyDetection&title_color=fff&icon_color=f9f9f9&text_color=f9f9f9&bg_color=30,F3D686,F39F86&" alt="san9min/TimeSeriesAnomalyDetection" />
+    <img src="./cards/TimeSeriesAnomalyDetection.svg" alt="san9min/TimeSeriesAnomalyDetection" />
 </a>
 </p>
 
@@ -110,7 +111,7 @@
 
 <p align="center">
 <a href="https://github.com/SUNGBEOMCHOI/Korean-Streaming-ASR.git">
-    <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=SUNGBEOMCHOI&repo=Korean-Streaming-ASR&title_color=fff&icon_color=f9f9f9&text_color=f9f9f9&bg_color=30,6df6ea,00ef91&" alt="Korean-Streaming-ASR" />
+    <img src="./cards/Korean-Streaming-ASR.svg" alt="Korean-Streaming-ASR" />
 </a>
 </p>
 
@@ -118,7 +119,7 @@
 
 <p align="center">
 <a href="https://github.com/san9min/E2E_OCR">
-    <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=san9min&repo=E2E_OCR&title_color=fff&icon_color=f9f9f9&text_color=f9f9f9&bg_color=30,F97316,EF4444&" alt="E2E_OCR" />
+    <img src="./cards/E2E_OCR.svg" alt="E2E_OCR" />
 </a>
 </p>
 
@@ -126,7 +127,7 @@
 
 <p align="center">
 <a href="https://github.com/san9min/yonseiuniv-financialengineering-deephedging.git">
-    <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=san9min&repo=yonseiuniv-financialengineering-deephedging&title_color=fff&icon_color=f9f9f9&text_color=f9f9f9&bg_color=30,7f00ff,00c6ff&" alt="Deep Hedging Repo" />
+    <img src="./cards/yonseiuniv-financialengineering-deephedging.svg" alt="Deep Hedging Repo" />
 </a>
 </p>
 
