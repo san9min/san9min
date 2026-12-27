@@ -62,64 +62,28 @@
 
 ### ⚙ Project Experiences
 
-<table align="center">
-<tr>
-<td width="50%" align="center" valign="bottom">
-<a href="#"><img src="./cards/updating.svg" alt="Updating..." /></a>
-</td>
-<td width="50%" align="center" valign="bottom">
-<b>Gemma2-2b-it Post-training</b><br>🏆 Honorable Mention @Google Cloud<br><br>
-<a href="https://github.com/san9min/tunix-hack.git"><img src="./cards/tunix-hack.svg" alt="san9min/tunix-hack" /></a>
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="bottom">
-<b>Midi-data Modification based on Diffusion Model 🎵</b><br><br>
-<a href="https://github.com/YAIxPOZAlabs/MuseDiffusion.git"><img src="./cards/MuseDiffusion.svg" alt="YAIxPOZAlabs/MuseDiffusion" /></a>
-</td>
-<td width="50%" align="center" valign="bottom">
-<b>3D Generation & Augmented Reality 🧊</b><br><br>
-<a href="https://github.com/studio-YAIVERSE/studio-YAIVERSE"><img src="./cards/studio-YAIVERSE.svg" alt="studio-YAIVERSE" /></a>
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="bottom">
-<b>Cartoon Avatar Generation 🥸</b><br><br>
-<a href="https://github.com/minsu1206/YAIVERSE"><img src="./cards/YAIVERSE.svg" alt="YAIVERSE" /></a>
-</td>
-<td width="50%" align="center" valign="bottom">
-<b>Time Series Anomaly Detection based on RL 🔍</b><br><br>
-<a href="https://github.com/san9min/TimeSeriesAnomalyDetection.git"><img src="./cards/TimeSeriesAnomalyDetection.svg" alt="san9min/TimeSeriesAnomalyDetection" /></a>
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="bottom">
-<b>Real Time Korean ASR 🗣️</b><br><br>
-<a href="https://github.com/SUNGBEOMCHOI/Korean-Streaming-ASR.git"><img src="./cards/Korean-Streaming-ASR.svg" alt="Korean-Streaming-ASR" /></a>
-</td>
-<td width="50%" align="center" valign="bottom">
-<b>End-to-End OCR 📝</b><br><br>
-<a href="https://github.com/san9min/E2E_OCR"><img src="./cards/E2E_OCR.svg" alt="E2E_OCR" /></a>
-</td>
-</tr>
-</table>
+<p align="center">
+    <a href="#"><img width="49%" src="./cards/updating.svg" alt="Updating..." /></a>
+    <a href="https://github.com/san9min/tunix-hack.git"><img width="49%" src="./cards/tunix-hack.svg" alt="Gemma2-2b-it Post-training (🏆 Honorable Mention @Google Cloud)" /></a>
+    <br>
+    <a href="https://github.com/YAIxPOZAlabs/MuseDiffusion.git"><img width="49%" src="./cards/MuseDiffusion.svg" alt="Midi-data Modification based on Diffusion Model 🎵" /></a>
+    <a href="https://github.com/studio-YAIVERSE/studio-YAIVERSE"><img width="49%" src="./cards/studio-YAIVERSE.svg" alt="3D Generation &amp; Augmented Reality 🧊" /></a>
+    <br>
+    <a href="https://github.com/minsu1206/YAIVERSE"><img width="49%" src="./cards/YAIVERSE.svg" alt="Cartoon Avatar Generation 🥸" /></a>
+    <a href="https://github.com/san9min/TimeSeriesAnomalyDetection.git"><img width="49%" src="./cards/TimeSeriesAnomalyDetection.svg" alt="Time Series Anomaly Detection based on RL 🔍" /></a>
+    <br>
+    <a href="https://github.com/SUNGBEOMCHOI/Korean-Streaming-ASR.git"><img width="49%" src="./cards/Korean-Streaming-ASR.svg" alt="Real Time Korean ASR 🗣️" /></a>
+    <a href="https://github.com/san9min/E2E_OCR"><img width="49%" src="./cards/E2E_OCR.svg" alt="End-to-End OCR 📝" /></a>
+</p>
 
 ### 📚 University Projects
 
 * Coursework @ **Yonsei University**
 
-<table align="center">
-<tr>
-<td width="50%" align="center" valign="bottom">
-<b>Quantum Computing with Qiskit ⚛️</b><br>2024 Fall<br><br>
-<a href="https://github.com/san9min/quantum_computer_yonsei_2024"><img src="./cards/quantum_computer_yonsei_2024.svg" alt="san9min/quantum_computer_yonsei_2024" /></a>
-</td>
-<td width="50%" align="center" valign="bottom">
-<b>Deep Hedging (Financial Engineering) 📈</b><br>2021 Fall<br><br>
-<a href="https://github.com/san9min/yonseiuniv-financialengineering-deephedging.git"><img src="./cards/yonseiuniv-financialengineering-deephedging.svg" alt="Deep Hedging Repo" /></a>
-</td>
-</tr>
-</table>
+<p align="center">
+    <a href="https://github.com/san9min/quantum_computer_yonsei_2024"><img width="49%" src="./cards/quantum_computer_yonsei_2024.svg" alt="Quantum Computing with Qiskit ⚛️ (2024 Fall)" /></a>
+    <a href="https://github.com/san9min/yonseiuniv-financialengineering-deephedging.git"><img width="49%" src="./cards/yonseiuniv-financialengineering-deephedging.svg" alt="Deep Hedging (Financial Engineering) 📈 (2021 Fall)" /></a>
+</p>
 
 <!-- markdown section end -->
 
