@@ -61,75 +61,48 @@
 
 * Updating...
 
-<h4 align="center"> Gemma2-2b-it Post-training </h4>
-<p align="center">
-🏆 Honorable Mention @Google Cloud
- </p>
-<p align="center">
-<a href="https://github.com/san9min/tunix-hack.git">
-    <img src="./cards/tunix-hack.svg" alt="san9min/tunix-hack" />
-</a>
-</p>
-
-
-
-
-<h4 align="center"> Midi-data Modification based on Diffusion Model 🎵 </h4>
- 
-<p align="center">
-<a href="https://github.com/YAIxPOZAlabs/MuseDiffusion.git">
-    <img src="./cards/MuseDiffusion.svg" alt="YAIxPOZAlabs/MuseDiffusion" />
-</a>
-</p>
-
-<h4 align="center"> 3D Generation & Augmented Reality 🧊 </h4>
-
-<p align="center">
-<a href="https://github.com/studio-YAIVERSE/studio-YAIVERSE">
-    <img src="./cards/studio-YAIVERSE.svg" alt="studio-YAIVERSE" />
-</a>
-</p>
-
-<h4 align="center"> Cartoon Avatar Generation 🥸 </h4>
-<p align="center">
-<a href="https://github.com/minsu1206/YAIVERSE">
-    <img src="./cards/YAIVERSE.svg" alt="YAIVERSE" />
-</a>
-</p>
-
-    
-<h4 align="center"> Time Seires Anomlay Detection based on RL 🔍</h4>
-
-<p align="center">
-<a href="https://github.com/san9min/TimeSeriesAnomalyDetection.git">
-    <img src="./cards/TimeSeriesAnomalyDetection.svg" alt="san9min/TimeSeriesAnomalyDetection" />
-</a>
-</p>
-
-
-<h4 align="center"> Real Time Korean ASR 🗣️</h4>
-
-<p align="center">
-<a href="https://github.com/SUNGBEOMCHOI/Korean-Streaming-ASR.git">
-    <img src="./cards/Korean-Streaming-ASR.svg" alt="Korean-Streaming-ASR" />
-</a>
-</p>
-
-<h4 align="center"> End-to-End OCR 📝</h4>
-
-<p align="center">
-<a href="https://github.com/san9min/E2E_OCR">
-    <img src="./cards/E2E_OCR.svg" alt="E2E_OCR" />
-</a>
-</p>
-
-<h4 align="center"> Deep Hedging (Financial Engineering) 📈</h4>
-
-<p align="center">
-<a href="https://github.com/san9min/yonseiuniv-financialengineering-deephedging.git">
-    <img src="./cards/yonseiuniv-financialengineering-deephedging.svg" alt="Deep Hedging Repo" />
-</a>
-</p>
+<table align="center">
+<tr>
+<td width="50%" align="center" valign="bottom">
+<b>Gemma2-2b-it Post-training</b><br>🏆 Honorable Mention @Google Cloud<br><br>
+<a href="https://github.com/san9min/tunix-hack.git"><img src="./cards/tunix-hack.svg" alt="san9min/tunix-hack" /></a>
+</td>
+<td width="50%" align="center" valign="bottom">
+<b>Midi-data Modification based on Diffusion Model 🎵</b><br><br>
+<a href="https://github.com/YAIxPOZAlabs/MuseDiffusion.git"><img src="./cards/MuseDiffusion.svg" alt="YAIxPOZAlabs/MuseDiffusion" /></a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="bottom">
+<b>3D Generation & Augmented Reality 🧊</b><br><br>
+<a href="https://github.com/studio-YAIVERSE/studio-YAIVERSE"><img src="./cards/studio-YAIVERSE.svg" alt="studio-YAIVERSE" /></a>
+</td>
+<td width="50%" align="center" valign="bottom">
+<b>Cartoon Avatar Generation 🥸</b><br><br>
+<a href="https://github.com/minsu1206/YAIVERSE"><img src="./cards/YAIVERSE.svg" alt="YAIVERSE" /></a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="bottom">
+<b>Time Series Anomaly Detection based on RL 🔍</b><br><br>
+<a href="https://github.com/san9min/TimeSeriesAnomalyDetection.git"><img src="./cards/TimeSeriesAnomalyDetection.svg" alt="san9min/TimeSeriesAnomalyDetection" /></a>
+</td>
+<td width="50%" align="center" valign="bottom">
+<b>Real Time Korean ASR 🗣️</b><br><br>
+<a href="https://github.com/SUNGBEOMCHOI/Korean-Streaming-ASR.git"><img src="./cards/Korean-Streaming-ASR.svg" alt="Korean-Streaming-ASR" /></a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="bottom">
+<b>End-to-End OCR 📝</b><br><br>
+<a href="https://github.com/san9min/E2E_OCR"><img src="./cards/E2E_OCR.svg" alt="E2E_OCR" /></a>
+</td>
+<td width="50%" align="center" valign="bottom">
+<b>Deep Hedging (Financial Engineering) 📈</b><br><br>
+<a href="https://github.com/san9min/yonseiuniv-financialengineering-deephedging.git"><img src="./cards/yonseiuniv-financialengineering-deephedging.svg" alt="Deep Hedging Repo" /></a>
+</td>
+</tr>
+</table>
 
 <!-- markdown section end -->
 
