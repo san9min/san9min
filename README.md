@@ -124,65 +124,7 @@
 <br>
 </details>
 <!-- BODY 1 END -->
-
-<!-- BODY 2 START -->
-<details>
-<summary align="center"> ⚙ See <b>what I can do</b> </summary>
-<hr/>
-<!-- markdown section start -->
-    
-### 🔧 Tech I Have Used
-
-#### Overview (I am fluent in)
-
-<!-- markdown section end -->
-<p align="left">
-<a href="https://www.python.org/">
-  <img src="https://www.vectorlogo.zone/logos/python/python-icon.svg" alt="python" width="40" height="40"/>
-</a>
-<a href="https://pytorch.org/">
-  <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/>
-</a>
-<a href="https://flutter.dev/">
-  <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/>
-</a>
-</p>
-<!-- markdown section start -->
-
-#### Langauges
-[![Python](https://img.shields.io/badge/PYTHON-3776AB.svg?&style=for-the-badge&logo=python&logoColor=white)](#Langauges)
-[![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)](#Langauges)
-[![JavaScript](https://img.shields.io/badge/JAVASCRIPT-F7DF1E.svg?&style=for-the-badge&logo=javascript&logoColor=323330)](#Langauges)
-[![Dart](https://img.shields.io/badge/DART-0075BA.svg?style=for-the-badge&logo=dart&logoColor=white)](#Langauges)
-[![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)](#Langauges)
-
-#### Libraries & Frameworks
-[![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)](#Libraries--Frameworks)
-[![Sklearn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)](#Libraries--Frameworks)
-[![Matplotlib](https://img.shields.io/badge/matplotlib-11557c?style=for-the-badge)](#Libraries--Frameworks)
-![SciPy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white)
-[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](#Libraries--Frameworks)
-[![ReactNative](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](#Libraries--Frameworks)
-[![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)](#Libraries--Frameworks)
-
-
-<!--
-[![GitHub](https://img.shields.io/badge/GITHUB-121011.svg?&style=for-the-badge&logo=github&logoColor=white)](#Skills)
-![Notion](https://img.shields.io/static/v1?style=for-the-badge&message=Notion&color=000000&logo=Notion&logoColor=FFFFFF&label=)
-![Slack](https://img.shields.io/static/v1?style=for-the-badge&message=Slack&color=4A154B&logo=Slack&logoColor=FFFFFF&label=)
-
-#### Develop
-![Visual Studio](https://img.shields.io/static/v1?style=for-the-badge&message=Visual+Studio&color=5C2D91&logo=Visual+Studio&logoColor=FFFFFF&label=)
-![Visual Studio Code](https://img.shields.io/static/v1?style=for-the-badge&message=Visual+Studio+Code&color=007ACC&logo=Visual+Studio+Code&logoColor=FFFFFF&label=)
--->
-
-<!-- markdown section end -->
-<hr/>
-</details>
-<br> <!-- last section: place break out of detail block -->
-<!-- BODY 2 END -->
-
-
+<br>
 
 <!-- FOOTER START -->
 <p align="center"><a href="#">
