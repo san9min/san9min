@@ -70,9 +70,9 @@
     <a href="https://github.com/studio-YAIVERSE/studio-YAIVERSE"><img width="49%" src="./cards/studio-YAIVERSE.svg" alt="3D Generation &amp; Augmented Reality 🧊" /></a>
     <br>
     <a href="https://github.com/minsu1206/YAIVERSE"><img width="49%" src="./cards/YAIVERSE.svg" alt="Cartoon Avatar Generation 🥸" /></a>
-    <a href="https://github.com/san9min/TimeSeriesAnomalyDetection.git"><img width="49%" src="./cards/TimeSeriesAnomalyDetection.svg" alt="Time Series Anomaly Detection based on RL 🔍" /></a>
-    <br>
     <a href="https://github.com/SUNGBEOMCHOI/Korean-Streaming-ASR.git"><img width="49%" src="./cards/Korean-Streaming-ASR.svg" alt="Real Time Korean ASR 🗣️" /></a>
+    <br>
+    <a href="https://github.com/san9min/TimeSeriesAnomalyDetection.git"><img width="49%" src="./cards/TimeSeriesAnomalyDetection.svg" alt="Time Series Anomaly Detection based on RL 🔍" /></a>
     <a href="https://github.com/san9min/E2E_OCR"><img width="49%" src="./cards/E2E_OCR.svg" alt="End-to-End OCR 📝" /></a>
 </p>
 
